@@ -1,11 +1,28 @@
+# Jogo de Diagnóstico de Computador
 
-  # Jogo de Diagnóstico de Computador
+Projeto pessoal desenvolvido por Guilherme Henrique Peterlini Tavares.
 
-  This is a code bundle for Jogo de Diagnóstico de Computador. The original project is available at https://www.figma.com/design/5CaNVoBW60SlaLWHBp8vM3/Jogo-de-Diagn%C3%B3stico-de-Computador.
+## Visão Geral
 
-  ## Running the code
+Jogo interativo (bundle gerado a partir de um design no Figma) sobre diagnóstico de problemas em computadores.
 
-  Run `npm i` to install the dependencies.
+## Estrutura do Repositório
 
-  Run `npm run dev` to start the development server.
-  
+| Arquivo | Descrição |
+|---|---|
+| `index.html` | Página principal do jogo |
+| `src/` | Código-fonte |
+| `package.json` | Dependências do projeto |
+
+## Como Usar
+
+1. Rode `npm i` para instalar as dependências.
+2. Rode `npm run dev` para iniciar o servidor de desenvolvimento.
+
+## Observações
+
+Projeto originado de um design no Figma, exportado como bundle de código.
+
+---
+
+Repositório: https://github.com/GUIPETAV/jogo-diagnostico-de-computador
